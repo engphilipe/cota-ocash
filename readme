@@ -1,0 +1,71 @@
+📌 Consumo de API Externa no Back End
+📖 Descrição
+
+Este projeto tem como objetivo desenvolver uma aplicação backend capaz de consumir uma API externa pública, tratar os dados recebidos e disponibilizá-los através de endpoints próprios.
+
+A aplicação atua como um intermediador entre o cliente e a API externa, aplicando regras de negócio, validações e tratamento de dados.
+
+🎯 Objetivo
+
+Criar um backend utilizando:
+
+Node.js com Express ou
+Spring MVC
+
+Que seja capaz de:
+
+Consumir uma API externa
+Processar os dados
+Expor uma API REST própria
+⚙️ Funcionamento
+
+Fluxo da aplicação:
+
+Cliente → Backend → API externa → Backend → Cliente
+
+O backend recebe a requisição, consulta a API externa, trata os dados e retorna uma resposta personalizada ao cliente.
+
+✅ Requisitos Funcionais
+Consumir pelo menos uma API externa pública
+Disponibilizar ao menos um endpoint REST próprio
+Realizar tratamento dos dados (formatação, filtragem ou validação)
+Implementar fluxo completo de requisição e resposta
+🚀 Requisitos Não Funcionais
+Organização em camadas (Controller, Service, etc.)
+Código limpo e modularizado
+Tratamento de erros (falhas de conexão, respostas inválidas, etc.)
+Uso de variáveis de ambiente para dados sensíveis
+🛠️ Tecnologias Permitidas
+Backend:
+Node.js com Express
+ou
+Spring MVC
+🌐 Sugestões de APIs Externas
+
+Você pode utilizar APIs como:
+
+API de clima
+API de CEP
+API de cotação de moedas
+API de filmes/séries
+📦 Entregáveis
+Código-fonte do projeto
+Documento contendo:
+Tecnologia escolhida
+API utilizada
+Descrição do funcionamento
+Evidências de execução (prints ou vídeo)
+🧪 Testes
+
+Ferramentas recomendadas:
+
+Postman
+📊 Critérios de Avaliação
+Funcionamento correto da aplicação
+Consumo adequado da API externa
+Organização e clareza do código
+Tratamento de erros
+Qualidade da documentação
+⚠️ Observações
+A escolha da tecnologia deve ser justificada
+O trabalho pode ser individual ou em dupla (dependendo do professor)

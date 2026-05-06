@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Cotações & Favoritos</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Painel de Cotações</h1>
+            <p>Gerencie suas moedas favoritas e veja cotações em tempo real.</p>
+        </header>
+
+        <section class="add-section card">
+            <h2>Adicionar Favorito</h2>
+            <form id="add-form">
+                <div class="input-group">
+                    <input type="text" id="currency-input" placeholder="Código (ex: USD)" maxlength="3" required>
+                    <input type="text" id="alias-input" placeholder="Apelido (ex: Dólar Viagem)" required>
+                    <button type="submit" class="btn-primary">Adicionar</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="list-section">
+            <h2>Suas Moedas Favoritas</h2>
+            <div id="favorites-container" class="grid-container">
+                <!-- Items will be injected here via JS -->
+            </div>
+        </section>
+    </div>
+
+    <!-- Modal para mostrar a cotação -->
+    <div id="quote-modal" class="modal hidden">
+        <div class="modal-content card">
+            <span class="close-btn">&times;</span>
+            <h2 id="modal-title">Cotação</h2>
+            <div class="quote-details">
+                <p><strong>Compra:</strong> R$ <span id="modal-buy">0.00</span></p>
+                <p><strong>Venda:</strong> R$ <span id="modal-sell">0.00</span></p>
+                <p><strong>Variação:</strong> <span id="modal-var">0.00%</span></p>
+                <p class="small">Última atualização: <span id="modal-date">-</span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
